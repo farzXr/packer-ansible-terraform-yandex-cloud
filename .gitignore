@@ -1,0 +1,18 @@
+# Ключи и секреты
+*.json
+*.key
+*.pem
+.env
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+
+# Packer
+packer/manifest-*.json
+packer/packer-key.json
+
+# Временные файлы
+*.log
+*.tmp
